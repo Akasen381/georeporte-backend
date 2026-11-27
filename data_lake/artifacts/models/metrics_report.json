@@ -1,0 +1,176 @@
+{
+  "fecha_entrenamiento_utc": "2026-11-27T00:45:38.927452+00:00",
+  "dataset": {
+    "registros_totales": 531,
+    "registros_train": 423,
+    "registros_test": 108,
+    "split_strategy": "temporal",
+    "etl_quality": {
+      "timestamp_utc": "2026-11-27T00:45:06.047277+00:00",
+      "registros_crudos": 531,
+      "registros_procesados": 531,
+      "fechas_invalidas_descartadas": 0,
+      "duplicados_eliminados": 0,
+      "nulos_imputados_total": 0,
+      "nulos_por_columna": {
+        "dbo5": 0,
+        "dqo": 0,
+        "sst": 0,
+        "coliformes_fecales": 0,
+        "ph": 0,
+        "oxigeno_disuelto": 0,
+        "ica": 0
+      },
+      "outliers_tratados_total": 10,
+      "outliers_por_columna": {
+        "dbo5": 0,
+        "dqo": 0,
+        "sst": 0,
+        "coliformes_fecales": 0,
+        "ph": 10,
+        "oxigeno_disuelto": 0,
+        "ica": 0
+      },
+      "distribucion_riesgo": {
+        "Alto": 220,
+        "Medio": 128,
+        "Critico": 93,
+        "Bajo": 90
+      },
+      "estaciones_cubiertas": 9,
+      "split_strategy": "temporal",
+      "test_size": 0.2,
+      "registros_train": 423,
+      "registros_test": 108
+    }
+  },
+  "modelo_regresion": {
+    "algoritmo": "RandomForestRegressor",
+    "cv_folds": 5,
+    "best_params": {
+      "max_depth": 6,
+      "min_samples_leaf": 2,
+      "min_samples_split": 5,
+      "n_estimators": 150
+    },
+    "cv_r2_mean": 0.9849,
+    "cv_r2_std": 0.001,
+    "cv_rmse_mean": 6.804,
+    "test_r2": 0.9845,
+    "test_rmse": 6.8549,
+    "test_mae": 4.4251,
+    "por_variable": {
+      "dbo5": {
+        "rmse": 6.4081,
+        "mae": 4.0492,
+        "r2": 0.9799
+      },
+      "dqo": {
+        "rmse": 11.7589,
+        "mae": 7.3678,
+        "r2": 0.9867
+      },
+      "ica": {
+        "rmse": 2.3977,
+        "mae": 1.8582,
+        "r2": 0.9869
+      }
+    }
+  },
+  "modelo_clasificacion": {
+    "algoritmo": "XGBClassifier",
+    "cv_folds": 5,
+    "best_params": {
+      "learning_rate": 0.05,
+      "max_depth": 3,
+      "n_estimators": 80,
+      "subsample": 0.85
+    },
+    "cv_f1_weighted_mean": 0.9787,
+    "cv_f1_weighted_std": 0.0138,
+    "cv_accuracy_mean": 0.9787,
+    "test_accuracy": 0.9907,
+    "test_f1_weighted": 0.9907,
+    "test_f1_macro": 0.9904,
+    "test_precision_weighted": 0.9909,
+    "test_recall_weighted": 0.9907,
+    "test_roc_auc_ovr_weighted": 1.0,
+    "test_roc_auc_ovr_macro": 1.0,
+    "clases": [
+      "Bajo",
+      "Medio",
+      "Alto",
+      "Critico"
+    ],
+    "confusion_matrix": [
+      [
+        18,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        27,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        44,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        18
+      ]
+    ],
+    "classification_report": {
+      "Bajo": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 18.0
+      },
+      "Medio": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 27.0
+      },
+      "Alto": {
+        "precision": 0.9777777777777777,
+        "recall": 1.0,
+        "f1-score": 0.9887640449438202,
+        "support": 44.0
+      },
+      "Critico": {
+        "precision": 1.0,
+        "recall": 0.9473684210526315,
+        "f1-score": 0.972972972972973,
+        "support": 19.0
+      },
+      "accuracy": 0.9907407407407407,
+      "macro avg": {
+        "precision": 0.9944444444444445,
+        "recall": 0.9868421052631579,
+        "f1-score": 0.9904342544791982,
+        "support": 108.0
+      },
+      "weighted avg": {
+        "precision": 0.990946502057613,
+        "recall": 0.9907407407407407,
+        "f1-score": 0.9906676339260608,
+        "support": 108.0
+      }
+    }
+  },
+  "score_regresion_r2": 0.9845,
+  "score_regresion_rmse": 6.8549,
+  "score_clasificador_acc": 0.9907,
+  "score_clasificador_f1": 0.9907,
+  "score_clasificador_roc_auc": 1.0
+}

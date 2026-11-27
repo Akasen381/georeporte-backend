@@ -1,0 +1,23 @@
+# Entorno y secretos
+.env
+.env.*
+!.env.example
+*.pem
+!supabase_cert.pem
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Bases locales, respaldos y archivos temporales
+*.db
+*.sqlite
+*.sqlite3
+*.log
+supabase/.temp/
+_backup_*/
+/c/

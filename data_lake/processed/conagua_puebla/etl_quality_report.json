@@ -1,0 +1,38 @@
+{
+  "timestamp_utc": "2026-11-27T00:45:06.047277+00:00",
+  "registros_crudos": 531,
+  "registros_procesados": 531,
+  "fechas_invalidas_descartadas": 0,
+  "duplicados_eliminados": 0,
+  "nulos_imputados_total": 0,
+  "nulos_por_columna": {
+    "dbo5": 0,
+    "dqo": 0,
+    "sst": 0,
+    "coliformes_fecales": 0,
+    "ph": 0,
+    "oxigeno_disuelto": 0,
+    "ica": 0
+  },
+  "outliers_tratados_total": 10,
+  "outliers_por_columna": {
+    "dbo5": 0,
+    "dqo": 0,
+    "sst": 0,
+    "coliformes_fecales": 0,
+    "ph": 10,
+    "oxigeno_disuelto": 0,
+    "ica": 0
+  },
+  "distribucion_riesgo": {
+    "Alto": 220,
+    "Medio": 128,
+    "Critico": 93,
+    "Bajo": 90
+  },
+  "estaciones_cubiertas": 9,
+  "split_strategy": "temporal",
+  "test_size": 0.2,
+  "registros_train": 423,
+  "registros_test": 108
+}

@@ -1,0 +1,15 @@
+[Unit]
+Description=GeoReporte Seguro FastAPI Backend (Uvicorn)
+After=network.target
+
+[Service]
+User=ubuntu
+Group=www-data
+WorkingDirectory=/opt/georeporte-backend
+EnvironmentFile=/opt/georeporte-backend/.env
+ExecStart=/opt/georeporte-backend/venv/bin/uvicorn app.main:app --host 0.0.0.0 --port 8000 --workers 2
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

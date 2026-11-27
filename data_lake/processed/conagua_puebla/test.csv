@@ -1,0 +1,109 @@
+estacion_id,nombre_estacion,region_id,municipio,fecha,anio,mes,es_temporada_lluvia,dbo5,dqo,sst,coliformes_fecales,ph,oxigeno_disuelto,ica,nivel_riesgo,relacion_dqo_dbo5
+PUE-ALSE-03,Río Alseseca - La Margarita,1,Puebla,2025-12-01,2025,12,0,96.95,197.03,121.3,85758.0,7.55,2.09,38.1,Alto,2.032
+PUE-ALSE-03,Río Alseseca - La Margarita,1,Puebla,2026-01-01,2026,1,0,79.73,183.16,109.12,102105.7,7.81,2.55,35.2,Alto,2.297
+PUE-ALSE-03,Río Alseseca - La Margarita,1,Puebla,2026-02-01,2026,2,0,95.82,218.0,101.78,75918.4,7.59,2.35,33.7,Alto,2.275
+PUE-ALSE-03,Río Alseseca - La Margarita,1,Puebla,2026-03-01,2026,3,0,77.55,205.58,89.21,62376.0,7.63,2.67,35.8,Alto,2.651
+PUE-ALSE-03,Río Alseseca - La Margarita,1,Puebla,2026-04-01,2026,4,0,78.43,192.66,108.31,63733.9,7.57,2.55,32.5,Alto,2.456
+PUE-ALSE-03,Río Alseseca - La Margarita,1,Puebla,2026-05-01,2026,5,0,90.46,187.67,93.05,78335.6,7.36,2.53,34.2,Alto,2.075
+PUE-ALSE-03,Río Alseseca - La Margarita,1,Puebla,2026-06-01,2026,6,1,66.79,149.91,156.26,54301.2,7.54,3.33,43.7,Alto,2.244
+PUE-ALSE-03,Río Alseseca - La Margarita,1,Puebla,2026-07-01,2026,7,1,64.21,148.02,127.85,48000.1,7.39,3.65,39.9,Alto,2.305
+PUE-ALSE-03,Río Alseseca - La Margarita,1,Puebla,2026-08-01,2026,8,1,60.41,140.18,149.81,50941.9,7.79,3.17,43.2,Alto,2.32
+PUE-ALSE-03,Río Alseseca - La Margarita,1,Puebla,2026-09-01,2026,9,1,59.69,169.76,121.17,55777.0,7.7,3.39,42.2,Alto,2.844
+PUE-ALSE-03,Río Alseseca - La Margarita,1,Puebla,2026-10-01,2026,10,1,63.3,148.05,135.48,61006.2,7.93,3.19,39.6,Alto,2.339
+PUE-ALSE-03,Río Alseseca - La Margarita,1,Puebla,2026-11-01,2026,11,0,89.07,244.38,91.04,93128.6,7.85,2.38,35.2,Alto,2.744
+PUE-ATLIX-04,Río Cantarranas,5,Atlixco,2025-12-01,2025,12,0,38.24,94.13,53.43,14004.5,7.44,3.64,50.7,Medio,2.462
+PUE-ATLIX-04,Río Cantarranas,5,Atlixco,2026-01-01,2026,1,0,43.58,86.7,55.27,15349.2,7.28,4.01,52.3,Alto,1.989
+PUE-ATLIX-04,Río Cantarranas,5,Atlixco,2026-02-01,2026,2,0,40.15,98.17,51.62,19043.4,7.43,3.87,47.5,Alto,2.445
+PUE-ATLIX-04,Río Cantarranas,5,Atlixco,2026-03-01,2026,3,0,44.0,90.41,35.04,18379.6,7.54,3.4,47.0,Alto,2.055
+PUE-ATLIX-04,Río Cantarranas,5,Atlixco,2026-04-01,2026,4,0,45.86,111.83,49.6,15366.3,7.37,4.29,47.9,Alto,2.439
+PUE-ATLIX-04,Río Cantarranas,5,Atlixco,2026-05-01,2026,5,0,40.91,94.45,44.78,17567.4,7.64,4.04,48.9,Alto,2.309
+PUE-ATLIX-04,Río Cantarranas,5,Atlixco,2026-06-01,2026,6,1,30.43,62.07,74.82,12156.4,7.37,6.33,62.5,Medio,2.04
+PUE-ATLIX-04,Río Cantarranas,5,Atlixco,2026-07-01,2026,7,1,29.29,67.62,76.65,12509.0,7.18,5.6,59.5,Medio,2.309
+PUE-ATLIX-04,Río Cantarranas,5,Atlixco,2026-08-01,2026,8,1,35.83,74.97,65.67,14663.5,7.41,5.58,63.1,Medio,2.092
+PUE-ATLIX-04,Río Cantarranas,5,Atlixco,2026-09-01,2026,9,1,29.05,66.56,75.83,11682.3,7.34,5.01,62.9,Medio,2.291
+PUE-ATLIX-04,Río Cantarranas,5,Atlixco,2026-10-01,2026,10,1,36.3,64.49,68.92,14905.5,7.39,5.45,58.3,Medio,1.777
+PUE-ATLIX-04,Río Cantarranas,5,Atlixco,2026-11-01,2026,11,0,45.2,96.47,54.38,20322.4,7.72,4.1,50.3,Alto,2.134
+PUE-ATOYAC-01,Río Atoyac - Puente México,1,Puebla,2025-12-01,2025,12,0,175.13,367.68,147.46,186092.2,7.7,1.12,19.7,Critico,2.099
+PUE-ATOYAC-01,Río Atoyac - Puente México,1,Puebla,2026-01-01,2026,1,0,155.74,359.72,168.69,168441.2,7.68,1.07,20.0,Critico,2.31
+PUE-ATOYAC-01,Río Atoyac - Puente México,1,Puebla,2026-02-01,2026,2,0,159.99,355.87,165.76,144032.9,7.59,1.01,19.6,Critico,2.224
+PUE-ATOYAC-01,Río Atoyac - Puente México,1,Puebla,2026-03-01,2026,3,0,170.9,406.01,175.89,179585.7,7.8,0.99,19.8,Critico,2.376
+PUE-ATOYAC-01,Río Atoyac - Puente México,1,Puebla,2026-04-01,2026,4,0,162.9,376.31,148.6,198334.0,8.03,1.05,20.2,Critico,2.31
+PUE-ATOYAC-01,Río Atoyac - Puente México,1,Puebla,2026-05-01,2026,5,0,175.96,357.66,165.63,184347.6,7.81,1.01,19.8,Critico,2.033
+PUE-ATOYAC-01,Río Atoyac - Puente México,1,Puebla,2026-06-01,2026,6,1,123.64,289.05,246.58,173574.6,7.68,1.49,24.9,Critico,2.338
+PUE-ATOYAC-01,Río Atoyac - Puente México,1,Puebla,2026-07-01,2026,7,1,139.73,247.55,206.11,119404.0,7.48,1.37,23.7,Critico,1.772
+PUE-ATOYAC-01,Río Atoyac - Puente México,1,Puebla,2026-08-01,2026,8,1,120.33,268.68,267.21,149904.3,7.71,1.34,25.2,Critico,2.233
+PUE-ATOYAC-01,Río Atoyac - Puente México,1,Puebla,2026-09-01,2026,9,1,106.34,296.04,251.54,121966.6,7.54,1.53,24.5,Critico,2.784
+PUE-ATOYAC-01,Río Atoyac - Puente México,1,Puebla,2026-10-01,2026,10,1,130.67,233.11,211.51,131303.2,7.81,1.38,25.4,Critico,1.784
+PUE-ATOYAC-01,Río Atoyac - Puente México,1,Puebla,2026-11-01,2026,11,0,152.51,364.33,163.95,198198.5,7.91,0.98,18.3,Critico,2.389
+PUE-AXUTLA-09,Río Mixteco - Axutla,6,Axutla,2025-12-01,2025,12,0,51.18,112.47,55.44,22921.5,7.76,3.76,47.9,Alto,2.198
+PUE-AXUTLA-09,Río Mixteco - Axutla,6,Axutla,2026-01-01,2026,1,0,46.38,107.85,48.65,24023.2,7.58,3.53,47.4,Alto,2.325
+PUE-AXUTLA-09,Río Mixteco - Axutla,6,Axutla,2026-02-01,2026,2,0,49.12,115.24,51.67,25628.2,7.78,3.88,44.9,Alto,2.346
+PUE-AXUTLA-09,Río Mixteco - Axutla,6,Axutla,2026-03-01,2026,3,0,48.88,112.03,54.04,16591.7,7.72,4.29,46.0,Alto,2.292
+PUE-AXUTLA-09,Río Mixteco - Axutla,6,Axutla,2026-04-01,2026,4,0,45.49,112.11,55.69,28470.7,7.51,3.95,48.2,Alto,2.464
+PUE-AXUTLA-09,Río Mixteco - Axutla,6,Axutla,2026-05-01,2026,5,0,47.75,111.84,59.56,27310.0,7.53,3.97,46.6,Alto,2.342
+PUE-AXUTLA-09,Río Mixteco - Axutla,6,Axutla,2026-06-01,2026,6,1,34.64,78.3,73.87,20298.2,7.69,4.73,57.1,Medio,2.26
+PUE-AXUTLA-09,Río Mixteco - Axutla,6,Axutla,2026-07-01,2026,7,1,34.93,84.6,79.52,15023.1,8.07,5.15,62.0,Medio,2.422
+PUE-AXUTLA-09,Río Mixteco - Axutla,6,Axutla,2026-08-01,2026,8,1,34.02,80.81,81.3,20366.6,7.86,5.34,57.3,Medio,2.375
+PUE-AXUTLA-09,Río Mixteco - Axutla,6,Axutla,2026-09-01,2026,9,1,32.86,79.71,82.0,16644.7,7.86,5.52,55.6,Medio,2.426
+PUE-AXUTLA-09,Río Mixteco - Axutla,6,Axutla,2026-10-01,2026,10,1,32.13,77.13,77.31,15865.0,7.9,5.2,58.4,Medio,2.401
+PUE-AXUTLA-09,Río Mixteco - Axutla,6,Axutla,2026-11-01,2026,11,0,42.75,99.19,55.52,16424.7,7.85,3.75,54.4,Alto,2.32
+PUE-NECAX-05,Presa Necaxa,2,Juan Galindo,2025-12-01,2025,12,0,8.7,19.79,19.55,591.5,7.28,6.98,79.4,Bajo,2.275
+PUE-NECAX-05,Presa Necaxa,2,Juan Galindo,2026-01-01,2026,1,0,9.27,21.33,19.44,576.1,7.38,6.97,78.8,Bajo,2.301
+PUE-NECAX-05,Presa Necaxa,2,Juan Galindo,2026-02-01,2026,2,0,10.61,20.66,16.41,504.8,7.09,6.42,76.8,Bajo,1.947
+PUE-NECAX-05,Presa Necaxa,2,Juan Galindo,2026-03-01,2026,3,0,9.16,20.25,14.59,534.1,7.2,6.36,80.0,Bajo,2.211
+PUE-NECAX-05,Presa Necaxa,2,Juan Galindo,2026-04-01,2026,4,0,10.51,18.37,16.63,457.8,7.06,7.02,76.6,Bajo,1.748
+PUE-NECAX-05,Presa Necaxa,2,Juan Galindo,2026-05-01,2026,5,0,9.57,17.8,19.14,421.3,7.21,6.8,82.7,Bajo,1.86
+PUE-NECAX-05,Presa Necaxa,2,Juan Galindo,2026-06-01,2026,6,1,6.24,11.64,25.46,468.7,7.39,9.08,94.0,Bajo,1.865
+PUE-NECAX-05,Presa Necaxa,2,Juan Galindo,2026-07-01,2026,7,1,7.42,13.75,26.19,397.0,7.36,10.0,98.0,Bajo,1.853
+PUE-NECAX-05,Presa Necaxa,2,Juan Galindo,2026-08-01,2026,8,1,6.69,14.73,20.58,330.5,7.14,8.69,97.1,Bajo,2.202
+PUE-NECAX-05,Presa Necaxa,2,Juan Galindo,2026-09-01,2026,9,1,6.51,15.92,25.0,368.5,7.15,9.05,98.0,Bajo,2.445
+PUE-NECAX-05,Presa Necaxa,2,Juan Galindo,2026-10-01,2026,10,1,6.49,14.08,24.24,294.5,7.08,8.71,98.0,Bajo,2.169
+PUE-NECAX-05,Presa Necaxa,2,Juan Galindo,2026-11-01,2026,11,0,9.98,20.98,19.53,506.8,7.26,6.65,78.4,Bajo,2.102
+PUE-SERDAN-08,Acuífero Libres-Oriental - Cd. Serdán,4,Chalchicomula de Sesma,2025-12-01,2025,12,0,33.71,84.77,46.05,12064.3,7.54,4.22,51.7,Medio,2.515
+PUE-SERDAN-08,Acuífero Libres-Oriental - Cd. Serdán,4,Chalchicomula de Sesma,2026-01-01,2026,1,0,40.48,84.89,40.34,10240.2,7.2,4.2,59.2,Alto,2.097
+PUE-SERDAN-08,Acuífero Libres-Oriental - Cd. Serdán,4,Chalchicomula de Sesma,2026-02-01,2026,2,0,33.03,81.57,44.58,8868.5,7.53,4.74,54.0,Medio,2.47
+PUE-SERDAN-08,Acuífero Libres-Oriental - Cd. Serdán,4,Chalchicomula de Sesma,2026-03-01,2026,3,0,45.24,71.1,44.79,10641.8,7.62,4.61,52.0,Alto,1.572
+PUE-SERDAN-08,Acuífero Libres-Oriental - Cd. Serdán,4,Chalchicomula de Sesma,2026-04-01,2026,4,0,37.47,70.03,42.94,11413.6,7.6,4.77,55.0,Medio,1.869
+PUE-SERDAN-08,Acuífero Libres-Oriental - Cd. Serdán,4,Chalchicomula de Sesma,2026-05-01,2026,5,0,37.24,75.54,37.62,12869.8,7.72,4.42,54.1,Medio,2.028
+PUE-SERDAN-08,Acuífero Libres-Oriental - Cd. Serdán,4,Chalchicomula de Sesma,2026-06-01,2026,6,1,24.34,62.11,59.99,10058.3,7.37,5.88,68.0,Medio,2.552
+PUE-SERDAN-08,Acuífero Libres-Oriental - Cd. Serdán,4,Chalchicomula de Sesma,2026-07-01,2026,7,1,27.6,56.53,51.34,8819.9,7.61,5.69,71.8,Medio,2.048
+PUE-SERDAN-08,Acuífero Libres-Oriental - Cd. Serdán,4,Chalchicomula de Sesma,2026-08-01,2026,8,1,28.7,57.94,56.7,8437.4,7.37,6.03,60.0,Medio,2.019
+PUE-SERDAN-08,Acuífero Libres-Oriental - Cd. Serdán,4,Chalchicomula de Sesma,2026-09-01,2026,9,1,28.08,51.13,64.71,7404.3,7.47,5.79,66.2,Medio,1.821
+PUE-SERDAN-08,Acuífero Libres-Oriental - Cd. Serdán,4,Chalchicomula de Sesma,2026-10-01,2026,10,1,29.22,47.4,63.43,8185.0,7.32,5.63,72.8,Medio,1.622
+PUE-SERDAN-08,Acuífero Libres-Oriental - Cd. Serdán,4,Chalchicomula de Sesma,2026-11-01,2026,11,0,34.02,74.0,45.11,11479.8,7.36,4.55,51.2,Medio,2.175
+PUE-TEHUA-06,Dren de Valsequillo / Tehuacán,7,Tehuacán,2025-12-01,2025,12,0,74.25,160.16,73.53,46887.2,7.73,2.74,36.4,Alto,2.157
+PUE-TEHUA-06,Dren de Valsequillo / Tehuacán,7,Tehuacán,2026-01-01,2026,1,0,75.81,171.43,78.8,69056.2,7.9,2.52,39.4,Alto,2.261
+PUE-TEHUA-06,Dren de Valsequillo / Tehuacán,7,Tehuacán,2026-02-01,2026,2,0,79.6,163.92,87.63,67934.1,7.53,2.58,39.7,Alto,2.059
+PUE-TEHUA-06,Dren de Valsequillo / Tehuacán,7,Tehuacán,2026-03-01,2026,3,0,76.37,185.13,83.76,58435.0,7.5,2.9,40.0,Alto,2.424
+PUE-TEHUA-06,Dren de Valsequillo / Tehuacán,7,Tehuacán,2026-04-01,2026,4,0,73.38,177.71,68.6,59458.0,7.79,2.72,39.9,Alto,2.422
+PUE-TEHUA-06,Dren de Valsequillo / Tehuacán,7,Tehuacán,2026-05-01,2026,5,0,72.75,185.29,72.74,55005.0,7.67,2.76,37.1,Alto,2.547
+PUE-TEHUA-06,Dren de Valsequillo / Tehuacán,7,Tehuacán,2026-06-01,2026,6,1,52.74,134.45,107.59,29874.8,7.96,3.96,44.0,Alto,2.549
+PUE-TEHUA-06,Dren de Valsequillo / Tehuacán,7,Tehuacán,2026-07-01,2026,7,1,56.24,122.63,115.46,41097.1,7.66,3.49,45.4,Alto,2.18
+PUE-TEHUA-06,Dren de Valsequillo / Tehuacán,7,Tehuacán,2026-08-01,2026,8,1,49.39,119.7,111.74,35134.2,7.8,3.98,45.7,Alto,2.424
+PUE-TEHUA-06,Dren de Valsequillo / Tehuacán,7,Tehuacán,2026-09-01,2026,9,1,54.32,131.55,117.81,39808.4,7.81,3.76,44.1,Alto,2.422
+PUE-TEHUA-06,Dren de Valsequillo / Tehuacán,7,Tehuacán,2026-10-01,2026,10,1,57.01,134.99,103.91,39584.0,7.8,3.61,49.6,Alto,2.368
+PUE-TEHUA-06,Dren de Valsequillo / Tehuacán,7,Tehuacán,2026-11-01,2026,11,0,88.89,168.44,69.81,57715.6,7.81,2.69,40.5,Alto,1.895
+PUE-TEZIU-07,Río Apulco - Teziutlán,3,Teziutlán,2025-12-01,2025,12,0,15.03,34.26,21.26,2033.7,7.2,6.61,69.1,Medio,2.279
+PUE-TEZIU-07,Río Apulco - Teziutlán,3,Teziutlán,2026-01-01,2026,1,0,18.46,34.04,23.58,2184.5,7.36,5.29,69.2,Medio,1.844
+PUE-TEZIU-07,Río Apulco - Teziutlán,3,Teziutlán,2026-02-01,2026,2,0,17.19,32.09,19.34,2053.7,7.56,6.43,70.0,Medio,1.867
+PUE-TEZIU-07,Río Apulco - Teziutlán,3,Teziutlán,2026-03-01,2026,3,0,17.33,31.37,18.67,1783.0,7.53,5.89,69.3,Medio,1.81
+PUE-TEZIU-07,Río Apulco - Teziutlán,3,Teziutlán,2026-04-01,2026,4,0,15.71,36.49,26.16,2758.9,7.28,6.09,64.9,Medio,2.323
+PUE-TEZIU-07,Río Apulco - Teziutlán,3,Teziutlán,2026-05-01,2026,5,0,18.0,29.57,22.99,1729.3,7.21,5.68,68.1,Medio,1.643
+PUE-TEZIU-07,Río Apulco - Teziutlán,3,Teziutlán,2026-06-01,2026,6,1,10.98,22.08,33.85,1231.4,7.33,8.61,85.1,Bajo,2.011
+PUE-TEZIU-07,Río Apulco - Teziutlán,3,Teziutlán,2026-07-01,2026,7,1,10.82,22.59,34.94,1519.0,7.22,8.26,82.5,Bajo,2.088
+PUE-TEZIU-07,Río Apulco - Teziutlán,3,Teziutlán,2026-08-01,2026,8,1,12.11,23.62,30.29,1290.3,7.17,8.28,92.7,Bajo,1.95
+PUE-TEZIU-07,Río Apulco - Teziutlán,3,Teziutlán,2026-09-01,2026,9,1,10.89,23.7,24.73,1346.6,7.3,7.59,83.3,Bajo,2.176
+PUE-TEZIU-07,Río Apulco - Teziutlán,3,Teziutlán,2026-10-01,2026,10,1,10.87,23.43,30.66,980.5,6.98,7.73,89.4,Bajo,2.155
+PUE-TEZIU-07,Río Apulco - Teziutlán,3,Teziutlán,2026-11-01,2026,11,0,12.56,31.07,21.32,2501.1,7.24,6.12,70.7,Bajo,2.474
+PUE-VALSEQ-02,Presa Valsequillo - Cortina,1,Puebla,2025-12-01,2025,12,0,120.18,288.03,123.06,87108.8,8.13,1.68,24.4,Critico,2.397
+PUE-VALSEQ-02,Presa Valsequillo - Cortina,1,Puebla,2026-01-01,2026,1,0,112.26,268.92,101.19,83441.3,8.26,1.66,28.5,Critico,2.396
+PUE-VALSEQ-02,Presa Valsequillo - Cortina,1,Puebla,2026-02-01,2026,2,0,131.49,291.22,106.96,108018.3,8.01,1.77,28.4,Critico,2.215
+PUE-VALSEQ-02,Presa Valsequillo - Cortina,1,Puebla,2026-03-01,2026,3,0,125.53,310.63,108.77,97237.0,8.37,1.69,27.5,Critico,2.475
+PUE-VALSEQ-02,Presa Valsequillo - Cortina,1,Puebla,2026-04-01,2026,4,0,133.66,276.18,124.4,112010.1,8.19,1.59,24.3,Critico,2.066
+PUE-VALSEQ-02,Presa Valsequillo - Cortina,1,Puebla,2026-05-01,2026,5,0,124.0,286.0,124.26,100355.5,7.9,1.8,26.0,Critico,2.306
+PUE-VALSEQ-02,Presa Valsequillo - Cortina,1,Puebla,2026-06-01,2026,6,1,94.24,220.51,176.05,74500.7,8.09,2.12,32.0,Alto,2.34
+PUE-VALSEQ-02,Presa Valsequillo - Cortina,1,Puebla,2026-07-01,2026,7,1,91.7,208.9,141.75,58397.6,8.26,2.35,32.4,Alto,2.278
+PUE-VALSEQ-02,Presa Valsequillo - Cortina,1,Puebla,2026-08-01,2026,8,1,90.4,205.43,177.75,64304.8,8.11,2.29,30.7,Alto,2.272
+PUE-VALSEQ-02,Presa Valsequillo - Cortina,1,Puebla,2026-09-01,2026,9,1,87.97,208.19,154.72,82828.9,7.97,2.33,30.7,Alto,2.367
+PUE-VALSEQ-02,Presa Valsequillo - Cortina,1,Puebla,2026-10-01,2026,10,1,100.64,207.82,179.27,54168.5,8.14,2.49,31.5,Alto,2.065
+PUE-VALSEQ-02,Presa Valsequillo - Cortina,1,Puebla,2026-11-01,2026,11,0,137.28,277.09,133.49,131457.6,8.05,1.71,27.0,Critico,2.018

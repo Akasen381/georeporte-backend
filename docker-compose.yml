@@ -1,0 +1,50 @@
+version: "3.9"
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: georeporte-postgres
+    environment:
+      POSTGRES_USER: georeporte
+      POSTGRES_PASSWORD: georeporte_dev_password
+      POSTGRES_DB: georeporte
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U georeporte"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  api:
+    build: .
+    container_name: georeporte-api
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: postgresql+psycopg2://georeporte:georeporte_dev_password@postgres:5432/georeporte
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000
+
+  streamlit:
+    build: .
+    container_name: georeporte-streamlit
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: postgresql+psycopg2://georeporte:georeporte_dev_password@postgres:5432/georeporte
+      API_BASE_URL: http://api:8000
+    ports:
+      - "8501:8501"
+    depends_on:
+      - api
+    command: streamlit run streamlit_app.py --server.address 0.0.0.0 --server.port 8501 --server.headless true
+
+volumes:
+  pgdata:
